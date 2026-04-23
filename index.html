@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            bottom: 0;
+            box-sizing: border-box;
+            font-family: system-ui,sans-serif;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: column;
+        }
+        h1{
+            font-size: 3.5em;
+
+        }
+        img{
+            width: 30%;
+        }
+        button{
+            width: 10em;
+            height: 3em;
+            font-size: 20px;
+            background-color: rgb(241, 124, 144);
+            border: none;
+            border-radius: 25px;
+            color: white;
+            transition: .2s;
+        }
+        #no{
+            transition: .3s;
+        }
+        button:hover{
+            box-shadow: 0 0 20px pink;
+        }
+        @media (max-width:750px) {
+            img{
+                width: 90%;
+            }
+            h1{
+                font-size: 2em;
+            }
+            .btns{
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column-reverse;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <script>
+        let count=0
+    </script>
+    <img id="img" src="تتجوزيني.jpg" alt="">
+    <h1 id="h">تتجوزيني ؟</h1>
+    <div class="btns">
+        <button id="no" onclick="
+        this.textContent='فكري في الموضوع'
+        count++
+            const top = Math.floor(Math.random()*80)            
+            const left = Math.floor(Math.random()*80)
+            this.style.position='absolute'
+            this.style.top=`${top}%`
+            this.style.left=`${left}%`
+            if(count>=5){this.textContent='مش هتعرفي ترفضي'}
+            ">لا</button>
+        <button onclick="
+            img.src='موافقه.jpg'
+            this.style.display='none'
+            no.style.display='none'
+            h.textContent='🥰 كنت متأكد انك هتوافقي'
+        ">🥰 موافقه</button>
+    </div>
+</body>
+</html>
